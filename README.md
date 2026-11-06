@@ -31,7 +31,7 @@ Jorge Luiz do Nascimento
 
 **3. API.** REST em `/api/v1` com JWT, perfis síndico e morador e documentação no Swagger (`/swagger-ui/index.html`). Rotas em [`doc/api.md`](doc/api.md).
 
-**4. Infraestrutura.** Servidor próprio (Java 21 e MySQL 8.4) publicado em HTTPS pelo Cloudflare Tunnel, sem abrir portas. Configuração em [`doc/infraestrutura.md`](doc/infraestrutura.md).
+**4. Infraestrutura.** Servidor próprio (Java 21 e MySQL 8.4) publicado em HTTPS pelo Cloudflare Tunnel, sem abrir portas. Passo a passo em [`doc/Manual_Configuracao.md`](doc/Manual_Configuracao.md).
 
 ## Como rodar
 
@@ -50,13 +50,5 @@ Acesso de demonstração: síndico `sindico@jcondo.com` / `sindico123`; morador 
 
 - `app/` - aplicação Spring Boot (painel, PWA e API)
 - `infra/` - scripts do servidor
-- `doc/` - PDFs, apresentação, diagramas e documentação
+- `doc/` - PDFs, apresentação, manual de configuração e API
 - `.github/workflows/ci-cd.yml` - testes e geração da versão
-
-## Diagramas
-
-![Diagrama de pacotes](doc/diagrama-pacotes-v2.png)
-
-![Diagrama de implantação](doc/diagrama-implantacao-v2.png)
-
-![Diagrama DevOps](doc/diagrama-devops-v2.png)
