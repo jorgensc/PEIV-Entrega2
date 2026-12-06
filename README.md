@@ -31,7 +31,7 @@ Jorge Luiz do Nascimento
 
 **3. API.** REST em `/api/v1` com JWT, perfis síndico e morador e documentação no Swagger (`/swagger-ui/index.html`). Rotas em [`doc/api.md`](doc/api.md).
 
-**4. Infraestrutura.** Servidor próprio (Java 21 e MySQL 8.4) publicado em HTTPS pelo Cloudflare Tunnel, sem abrir portas. Passo a passo em [`doc/Manual_Configuracao.md`](doc/Manual_Configuracao.md).
+**4. Infraestrutura.** Servidor próprio (Java 21 e MySQL 8.4) publicado em HTTPS pelo Cloudflare Tunnel, sem abrir portas. Configuração em [`doc/Manual_Configuracao.md`](doc/Manual_Configuracao.md).
 
 ## Como rodar
 

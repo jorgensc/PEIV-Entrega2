@@ -1,5 +1,5 @@
 -- JCondo - script do banco de dados (versao 2.0)
--- Funciona no MySQL do XAMPP e no Azure Database for MySQL.
+-- Funciona no MySQL 8 do servidor e no do XAMPP.
 --
 -- Nao e obrigatorio rodar: a aplicacao cria as tabelas sozinha na primeira subida
 -- (JPA com ddl-auto=update) e, com SEED_DEMO=true, carrega o sindico, os moradores,
